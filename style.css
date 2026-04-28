@@ -1,0 +1,14 @@
+body { background-color: #fdf6f0; }
+.login-card { 
+    background: #ffffff; 
+    width: 350px; 
+    border-radius: 20px; 
+    border: 2px solid #e6b8af; 
+}
+.btn-primary { 
+    background-color: #e6b8af !important; 
+    border: none !important; 
+}
+.btn-primary:disabled { 
+    background-color: #ccc !important; 
+}
